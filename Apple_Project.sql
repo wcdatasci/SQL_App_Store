@@ -40,7 +40,7 @@ from apple_store
 --The min is 0, max is 5, and the average is 3.53
 
 
---*Instights--
+--*Insights--
 select case
 			When price > 0 then 'Paid'
 			Else 'Free'
